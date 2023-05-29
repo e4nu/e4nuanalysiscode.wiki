@@ -36,6 +36,6 @@ All files are located in the ifarm: `http:///w/hallb-scshelf2102/clas/claseg2/ap
 > 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_56Fe_2261_neutrino6_united4_radphot_test_100M.root`
 > 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_56Fe_2261_neutrino6_united4_radphot_test_100M.root`
 
-
+Note that these files are old and the pi0 are not decayed.
 
 
