@@ -5,7 +5,7 @@ Most splines can be found here: `/pnfs/genie/persistent/users/apapadop/mySplines
 # Event Generator files
 In genie gpvms: 
 For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Exclusive/electrons/`
-* 4He_2261GeV/apapadop_SuSav2_4He_2261GeV_master.root  
+* 4He_2261GeV/apapadop_SuSav2_4He_2261GeV_master.root  \\
 * 4He_4461GeV/apapadop_SuSav2_4He_4461GeV_master.root    
 * 56Fe_2261GeV/apapadop_SuSav2_56Fe_2261GeV_master.root  
 * 56Fe_4461GeV/apapadop_SuSav2_56Fe_4461GeV_master.root 
