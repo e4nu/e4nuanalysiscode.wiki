@@ -1,0 +1,41 @@
+# Cross section files
+In genie gvpms: 
+Most splines can be found here: `/pnfs/genie/persistent/users/apapadop/mySplines`. The files for different Q2 minimum values are available there. The path must be used in the analysis configuration
+
+# Event Generator files
+In genie gpvms: 
+For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Exclusive/electrons/`
+* 4He_2261GeV/apapadop_SuSav2_4He_2261GeV_master.root  
+* 4He_4461GeV/apapadop_SuSav2_4He_4461GeV_master.root    
+* 56Fe_2261GeV/apapadop_SuSav2_56Fe_2261GeV_master.root  
+* 56Fe_4461GeV/apapadop_SuSav2_56Fe_4461GeV_master.root 
+* C12_1161GeV/apapadop_SuSav2_C12_1161GeV_master.root  
+* C12_2261GeV/apapadop_SuSav2_C12_2261GeV_master.root  
+* C12_4461GeV/apapadop_SuSav2_C12_4461GeV_master.root
+
+The corresponding files with QEL-radiative corrections. 
+ 
+The same folder structure is used to access the G18_10a files: `/pnfs/genie/persistent/users/apapadop/e4v_G2018/Exclusive/electrons`.
+
+# Data files
+All files are located in the ifarm: `http:///w/hallb-scshelf2102/clas/claseg2/apapadop/`. Only e4nu members with ifarm account can access these. 
+
+* Carbon 12 files: 
+> 1.161 GeV: `GetCharge_genie_filtered_data_e2a_ep_C12_1161_neutrino6_united4_radphot_test_100M.root`
+> 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_C12_2261_neutrino6_united4_radphot_test_100M.root`
+> 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_C12_4461_neutrino6_united4_radphot_test_100M.root`
+
+* He4 files: 
+> 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_4He_2261_neutrino6_united4_radphot_test_100M.root`
+> 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_4He_4461_neutrino6_united4_radphot_test_100M.root`
+
+* CH2 files: 
+> 1.161 GeV: `GetCharge_genie_filtered_data_e2a_ep_CH2_1161_neutrino6_united4_radphot_test_100M.root`
+
+* Fe 56 files: 
+> 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_56Fe_2261_neutrino6_united4_radphot_test_100M.root`
+> 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_56Fe_2261_neutrino6_united4_radphot_test_100M.root`
+
+
+
+
