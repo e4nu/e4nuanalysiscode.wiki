@@ -20,19 +20,19 @@ The same folder structure is used to access the G18_10a files: `/pnfs/genie/pers
 # Data files
 All files are located in the ifarm: `http:///w/hallb-scshelf2102/clas/claseg2/apapadop/`. Only e4nu members with ifarm account can access these. 
 
-* Carbon 12 files: 
+**Carbon 12 files: **
 - 1.161 GeV: `GetCharge_genie_filtered_data_e2a_ep_C12_1161_neutrino6_united4_radphot_test_100M.root`
 - 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_C12_2261_neutrino6_united4_radphot_test_100M.root`
 - 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_C12_4461_neutrino6_united4_radphot_test_100M.root`
 
-* He4 files: 
+**He4 files: **
 - 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_4He_2261_neutrino6_united4_radphot_test_100M.root`
 - 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_4He_4461_neutrino6_united4_radphot_test_100M.root`
 
-* CH2 files: 
+**CH2 files:**
 - 1.161 GeV: `GetCharge_genie_filtered_data_e2a_ep_CH2_1161_neutrino6_united4_radphot_test_100M.root`
 
-* Fe 56 files: 
+**Fe 56 files: **
 - 2.261 GeV: `GetCharge_genie_filtered_data_e2a_ep_56Fe_2261_neutrino6_united4_radphot_test_100M.root`
 - 4.461 GeV: `GetCharge_genie_filtered_data_e2a_ep_56Fe_2261_neutrino6_united4_radphot_test_100M.root`
 
