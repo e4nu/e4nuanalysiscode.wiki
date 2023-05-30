@@ -33,9 +33,9 @@
 ## Run configuration
 * IsData		false
 * IsCLAS6Analysis       true
-* EBeam			<ENERGY>
-* TargetPdg		<TARGET>
-* NEvents		<Number of events>
+* EBeam			_ENERGY_
+* TargetPdg		_TARGET_
+* NEvents		_Number of events_
 * SubtractBkg           true
 * Toplogy 		11:1,2212:1,-211:0,221:0,22:0
 * MaxBackgroundMultiplicity 4
