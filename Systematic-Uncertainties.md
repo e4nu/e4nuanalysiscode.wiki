@@ -17,8 +17,7 @@ The subtraction of events with undetected pions depends on the CLAS acceptance f
 
 ## Photon identification cuts
 
-We also varied the photon identification cuts. We identified photons as neutral particle hits in the calorimeter with a velocity greater than two standard deviations (3σ at 1.159 GeV) below the mean of the photon velocity peak (at v = c). We varied this limit by ±0.25σ. This gave an uncertainty in the resulting subtracted spectra of 0.1%, 0.5% and 2% at
-1.159, 2.257 and 4.453 GeV, respectively.
+We also varied the photon identification cuts. We identified photons as neutral particle hits in the calorimeter with a velocity greater than two standard deviations (3σ at 1.159 GeV) below the mean of the photon velocity peak (at v = c). We varied this limit by ±0.25σ. This gave an uncertainty in the resulting subtracted spectra of 0.1%, 0.5% and 2% at 1.159, 2.257 and 4.453 GeV, respectively.
 
 ## The sector-to-sector variation of the data to e-GENIE ratio
 
@@ -29,7 +28,7 @@ The primary difference among the sectors is the distribution of dead detector ch
 
 ## The model dependence of the acceptance correction
 
-We calculated the acceptance correction factors using both G2018 and SuSAv2. We shifted the G2018 results so that the energy reconstruction peaks lined up at the correct beam energy. We used the bin-by-bin average of the two correction factors as the acceptance correction factor and the bin-by-bin difference divided by 12 as the uncertainty. We averaged the uncertainty over the entire peak to avoid large uncertainties due to small misalignments. 
+We calculated the acceptance correction factors using both G2018 and SuSAv2. We shifted the G2018 results so that the energy reconstruction peaks lined up at the correct beam energy. We used the bin-by-bin average of the two correction factors as the acceptance correction factor and the bin-by-bin difference divided by √12 as the uncertainty. We averaged the uncertainty over the entire peak to avoid large uncertainties due to small misalignments. 
 
 ![image](https://github.com/e4nu/e4nuanalysiscode/assets/36236227/f0019670-a4c7-4e6b-bf38-8fd93d8afedf)
 
