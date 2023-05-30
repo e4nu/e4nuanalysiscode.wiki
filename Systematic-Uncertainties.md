@@ -23,11 +23,16 @@ We also varied the photon identification cuts. We identified photons as neutral 
 
 ## The sector-to-sector variation of the data to e-GENIE ratio
 
-CLAS has six almost-identical sectors (see Extended Data Fig. 9a). The primary difference among the sectors is the distribution of dead detector channels. We attempted to account for these dead channels in our fiducial cuts (where we cut away dead or partially dead regions of the detector) and in our acceptance maps, where we measured the effect of the dead detectors on the particle detection efficiency and applied that efficiency to the particles generated in the e-GENIE Monte Carlo simulation. If our fiducial cuts and acceptance maps completely accounted for the effect of the dead and inefficient detector channels, then the ratio of data to e-GENIE should be the same for all six sectors. We discarded sectors with anomalous data to e-GENIE ratios and used the variance of the ratios for the remaining sectors as a measure of the uncertainty in the measured normalized yields. This gave a point-to-point systematic uncertainty of 6%.
+CLAS has six almost-identical sectors:
+![image](https://github.com/e4nu/e4nuanalysiscode/assets/36236227/ae1e2756-b625-4b54-9905-bd6437e1da08)
+
+The primary difference among the sectors is the distribution of dead detector channels. We attempted to account for these dead channels in our fiducial cuts (where we cut away dead or partially dead regions of the detector) and in our acceptance maps, where we measured the effect of the dead detectors on the particle detection efficiency and applied that efficiency to the particles generated in the e-GENIE Monte Carlo simulation. If our fiducial cuts and acceptance maps completely accounted for the effect of the dead and inefficient detector channels, then the ratio of data to e-GENIE should be the same for all six sectors. We discarded sectors with anomalous data to e-GENIE ratios and used the variance of the ratios for the remaining sectors as a measure of the uncertainty in the measured normalized yields. This gave a point-to-point systematic uncertainty of 6%.
 
 ## The model dependence of the acceptance correction
 
-We calculated the acceptance correction factors using both G2018 and SuSAv2. We shifted the G2018 results so that the energy reconstruction peaks lined up at the correct beam energy. We used the bin-by-bin average of the two correction factors as the acceptance correction factor and the bin-by-bin difference divided by 12 as the uncertainty. We averaged the uncertainty over the entire peak to avoid large uncertainties due to small misalignments. See Extended Data Fig. 8a–f.
+We calculated the acceptance correction factors using both G2018 and SuSAv2. We shifted the G2018 results so that the energy reconstruction peaks lined up at the correct beam energy. We used the bin-by-bin average of the two correction factors as the acceptance correction factor and the bin-by-bin difference divided by 12 as the uncertainty. We averaged the uncertainty over the entire peak to avoid large uncertainties due to small misalignments. 
+
+![image](https://github.com/e4nu/e4nuanalysiscode/assets/36236227/f0019670-a4c7-4e6b-bf38-8fd93d8afedf)
 
 ## Uncertainties in the normalization measurement
 
