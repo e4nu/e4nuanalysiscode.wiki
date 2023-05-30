@@ -10,7 +10,7 @@ In the [e4nu Nature Paper](https://www.nature.com/articles/s41586-021-04046-5) c
 
 ## Angular dependence of the pion-production cross-section (for the undetected-pion subtraction)
 
-When we rotated events containing pions around the momentum transfer vector, we assumed that the cross-section did not depend on ϕ. We tested the ϕ independence of the pion-production cross-section by weighting the subtraction using the measured ϕ-dependent H(e, e′pπ) cross-sections of ref. 59. This changed the subtracted spectra by about 1% and was included as a systematic uncertainty. 
+When we rotated events containing pions around the momentum transfer vector, we assumed that the cross-section did not depend on ϕ. We tested the ϕ independence of the pion-production cross-section by weighting the subtraction using the measured ϕ-dependent H(e, e′pπ) cross-sections of [PhysRevC.101.015208](https://journals.aps.org/prc/pdf/10.1103/PhysRevC.101.015208). This changed the subtracted spectra by about 1% and was included as a systematic uncertainty. 
 
 ## Effects of fiducial cuts on undetected particle subtraction
 
