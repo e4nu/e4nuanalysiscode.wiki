@@ -1,4 +1,3 @@
-## User Guide
 New analysis can be performed by ***simply modifying the configuration file***, where the topology definition can be adjusted to the new analysis. 
 # User Guide
 E4nu users might want to ***include analysis features specific to their analysis***. This section depicts the best coding practices for this goal in the e4nuanalysis software.
