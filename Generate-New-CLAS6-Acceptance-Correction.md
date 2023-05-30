@@ -5,7 +5,8 @@ The acceptance correction is computed as the ratio between True Genie and True R
 ![image](https://github.com/e4nu/e4nuanalysiscode/assets/36236227/d6e267cf-f55e-401a-899c-8512ce8b5d09)
 
 The acceptance correction factor is the ratio of the number of true signal events without detector effects to the number of true signal events with detector effects. The detector effects included momentum resolution, fiducial (acceptance) cuts and efficiency maps.
-The fiducial cuts determine the useful areas of the detector as a function of particle momenta and angles, and the efficiency maps describe the efficiency of the detector as a function of particle momenta and angles.
+The fiducial cuts determine the useful areas of the detector as a function of particle momenta and angles, and the efficiency maps describe the efficiency of the detector as a function of particle momenta and angles. This factor corrects the effective electron
+and proton solid angles to almost 4π. It excludes all electrons, pions and protons below their minimum angles
 
 
 The easier way to compute the required input files for the acceptance calculation is the following:
