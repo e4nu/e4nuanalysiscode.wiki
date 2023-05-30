@@ -1,4 +1,3 @@
-# Systematic Uncertanties 
 In the [e4nu Nature Paper](https://www.nature.com/articles/s41586-021-04046-5) considered several major sources of systematic uncertainties:
 
 1. Angular dependence of the pion-production cross-section (for the undetected-pion subtraction)
