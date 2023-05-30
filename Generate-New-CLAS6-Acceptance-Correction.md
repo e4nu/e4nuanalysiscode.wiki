@@ -4,6 +4,10 @@ Acceptance correction are essential to correct for detector effects. In particul
 The acceptance correction is computed as the ratio between True Genie and True Reco. True GENIE is computed using GENIE events without detector effects (no smearing, fiducial cuts or efficiency weights). It does consider kinematic cuts (theta, momentum, Q2, W). All sectors are used. For the true reconstructed we use true signal events after momentum and theta cuts, with detector effects (efficiency, smearing and fiducials). In the following table you can find the summary of cuts applied in each case:
 ![image](https://github.com/e4nu/e4nuanalysiscode/assets/36236227/d6e267cf-f55e-401a-899c-8512ce8b5d09)
 
+The acceptance correction factor is the ratio of the number of true signal events without detector effects to the number of true signal events with detector effects. The detector effects included momentum resolution, fiducial (acceptance) cuts and efficiency maps.
+The fiducial cuts determine the useful areas of the detector as a function of particle momenta and angles, and the efficiency maps describe the efficiency of the detector as a function of particle momenta and angles.
+
+
 The easier way to compute the required input files for the acceptance calculation is the following:
 1. Design the configuration file for your analysis. For instance: `https://github.com/e4nu/e4nuanalysiscode/blob/master/ConfFiles/example_configuration.txt`
 
