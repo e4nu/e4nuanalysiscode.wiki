@@ -36,7 +36,9 @@ Create a directory in the `pnfs` are, either persistent or scratch. Store any re
 
 GENIE doesn't decay pi0 by default. This can be enabled by changing a GENIE configuration file. [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml). 
 To use this file to configure GENIE in your jobs, simply create a `config` directory within your jobs directory and store the [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml) file in it. The following [line](https://github.com/GENIE-MC/Generator/blob/2735d7106e709e89567d91558380992022f8857c/config/CommonDecay.xml#L29) must be modified to enable pi0 decay: 
-`     <param type="bool" name="DecayParticleWithCode=111">   false </param>  <!--  pi^{0}            -->`
+```
+     <param type="bool" name="DecayParticleWithCode=111">   false </param>  <!--  pi^{0}            -->
+```
 Simply change the bool to `true`.
 
 ## Launch jobs
