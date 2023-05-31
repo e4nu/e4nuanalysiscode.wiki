@@ -2,46 +2,32 @@
 To run the GENIE files in the genie gpvms, you need an environmental variable setup to the Generator directory. 
 1. In your software are: `git clone https://github.com/GENIE-MC/Generator.git;`
 2. Create a `genie_env.sh` file containing the following and source it: 
-```#!/bin/bash
+```
+#!/bin/bash
 
 source /grid/fermiapp/products/larsoft/setups
-setup root v6_12_06a -q e17:debug```
+setup root v6_12_06a -q e17:debug
+setup lhapdf v5_9_1k -q e17:debug
+setup log4cpp v1_1_3a -q e17:debug
+setup pdfsets v5_9_1b
 
-`setup lhapdf v5_9_1k -q e17:debug`
+setup gdb v8_1
+setup git v2_15_1
+echo "Setting GENIE environment variables..."`
 
-`setup log4cpp v1_1_3a -q e17:debug`
+THIS_DIRECTORY="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"`
+export GENIEBASE=$THIS_DIRECTORY
+export GENIE=$GENIEBASE/Generator
+export PYTHIA6=$PYTHIA_FQ_DIR/lib
+export LHAPDF5_INC=$LHAPDF_INC
+export LHAPDF5_LIB=$LHAPDF_LIB
+export XSECSPLINEDIR=$GENIEBASE/data
+export GENIE_REWEIGHT=$GENIEBASE/Reweight
+export PATH=$GENIE/bin:$GENIE_REWEIGHT/bin:$PATH
+export LD_LIBRARY_PATH=$GENIE/lib:$GENIE_REWEIGHT/lib:$LD_LIBRARY_PATH`
 
-`setup pdfsets v5_9_1b`
-
-`# Set up much more recent versions of gdb and git`
-
-`setup gdb v8_1`
-
-`setup git v2_15_1`
-
-`echo "Setting GENIE environment variables..."`
-
-`THIS_DIRECTORY="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"`
-
-`export GENIEBASE=$THIS_DIRECTORY`
-
-`export GENIE=$GENIEBASE/Generator`
-
-`export PYTHIA6=$PYTHIA_FQ_DIR/lib`
-
-`export LHAPDF5_INC=$LHAPDF_INC`
-
-`export LHAPDF5_LIB=$LHAPDF_LIB`
-
-`export XSECSPLINEDIR=$GENIEBASE/data`
-
-`export GENIE_REWEIGHT=$GENIEBASE/Reweight`
-
-`export PATH=$GENIE/bin:$GENIE_REWEIGHT/bin:$PATH`
-
-`export LD_LIBRARY_PATH=$GENIE/lib:$GENIE_REWEIGHT/lib:$LD_LIBRARY_PATH`
-
-`unset GENIEBASE`
+unset GENIEBASE
+```
 
 It is not necessary to install GENIE locally to run jobs on the grid. This steps give you access to GENIE scripts to submit jobs at the grid. The scripts live [here.](https://github.com/GENIE-MC/Generator/tree/master/src/scripts/production/python)
 
@@ -59,6 +45,8 @@ The script of interest for e4nu is [src/scripts/production/python/eAScatteringGr
 `python eAScatteringGridSubmitter.py -h`. Additional instructions are provided in the GENIE READme.
 
 Example to run e-C12 events with SUSAv2 and DUNE's flux: 
-`python eAScatteringGridSubmitter.py --jobs-topdir /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles --total-xsec /pnfs/genie/persistent/users/jtenavid/Splines/GEM21_11a_00_000/master-routine_validation_01-xsec_vA/total_xsec.xml --config-dir /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles/config/ --probe-list 11 --vN-gen-list none --vA-gen-list none --e-ntotevents 10000000 --flux /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles/flux_dune_neutrino_ND.root,numu_flux --e-minenergy-fluxrange 1 --e-maxenergy-fluxrange 6 --starting-point 4 --no-ghep-output --gst-output --tune GEM21_11a_00_000 --e-tgt-list 1000060120`
+```
+python eAScatteringGridSubmitter.py --jobs-topdir /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles --total-xsec /pnfs/genie/persistent/users/jtenavid/Splines/GEM21_11a_00_000/master-routine_validation_01-xsec_vA/total_xsec.xml --config-dir /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles/config/ --probe-list 11 --vN-gen-list none --vA-gen-list none --e-ntotevents 10000000 --flux /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles/flux_dune_neutrino_ND.root,numu_flux --e-minenergy-fluxrange 1 --e-maxenergy-fluxrange 6 --starting-point 4 --no-ghep-output --gst-output --tune GEM21_11a_00_000 --e-tgt-list 1000060120
+```
 
 Notice `--config-dir` will configure GENIE to decay pi0.
