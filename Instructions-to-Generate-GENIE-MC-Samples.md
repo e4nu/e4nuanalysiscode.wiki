@@ -2,13 +2,10 @@
 To run the GENIE files in the genie gpvms, you need an environmental variable setup to the Generator directory. 
 1. In your software are: `git clone https://github.com/GENIE-MC/Generator.git;`
 2. Create a `genie_env.sh` file containing the following and source it: 
-`#!/bin/bash`
+```#!/bin/bash
 
-`# Set up the UPS products needed to build and use GENIE`
-
-`source /grid/fermiapp/products/larsoft/setups`
-
-`setup root v6_12_06a -q e17:debug`
+source /grid/fermiapp/products/larsoft/setups
+setup root v6_12_06a -q e17:debug```
 
 `setup lhapdf v5_9_1k -q e17:debug`
 
