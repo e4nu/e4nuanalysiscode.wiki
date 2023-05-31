@@ -1,0 +1,46 @@
+## Setup the GENIE enviroment
+To run the GENIE files in the genie gpvms, you need an environmental variable setup to the Generator directory. 
+1. In your software are: `git clone https://github.com/GENIE-MC/Generator.git;`
+2. Create a `genie_env.sh` file containing the following and source it: 
+`#!/bin/bash`
+
+`# Set up the UPS products needed to build and use GENIE`
+`source /grid/fermiapp/products/larsoft/setups`
+`setup root v6_12_06a -q e17:debug`
+`setup lhapdf v5_9_1k -q e17:debug`
+`setup log4cpp v1_1_3a -q e17:debug`
+`setup pdfsets v5_9_1b`
+
+`# Set up much more recent versions of gdb and git`
+`setup gdb v8_1`
+`setup git v2_15_1`
+
+`echo "Setting GENIE environment variables..."`
+
+`# Finds the directory where this script is located. This method isn't`
+`# foolproof. See https://stackoverflow.com/a/246128/4081973 if you need`
+`# something more robust for edge cases (e.g., you're calling the script using`
+`# symlinks).`
+`THIS_DIRECTORY="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"`
+
+`export GENIEBASE=$THIS_DIRECTORY`
+`export GENIE=$GENIEBASE/Generator`
+`export PYTHIA6=$PYTHIA_FQ_DIR/lib`
+`export LHAPDF5_INC=$LHAPDF_INC`
+`export LHAPDF5_LIB=$LHAPDF_LIB`
+`export XSECSPLINEDIR=$GENIEBASE/data`
+`export GENIE_REWEIGHT=$GENIEBASE/Reweight`
+`export PATH=$GENIE/bin:$GENIE_REWEIGHT/bin:$PATH`
+`export LD_LIBRARY_PATH=$GENIE/lib:$GENIE_REWEIGHT/lib:$LD_LIBRARY_PATH`
+`unset GENIEBASE`
+
+It is not necessary to install GENIE locally to run jobs on the grid. This steps give you access to GENIE scripts to submit jobs at the grid. The scripts live [here.](https://github.com/GENIE-MC/Generator/tree/master/src/scripts/production/python)
+
+## Prepare input files
+Create a directory in the `pnfs` are, either persistent or scratch. Store any required input file there (such as flux).
+
+GENIE doesn't decay pi0 by default. This can be enabled by changing a GENIE configuration file. [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml). 
+To use this file to configure GENIE in your jobs, simply create a `config` directory within your jobs directory and store the [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml) file in it. The following [line](https://github.com/GENIE-MC/Generator/blob/2735d7106e709e89567d91558380992022f8857c/config/CommonDecay.xml#L29) must be modified to enable pi0 decay: 
+`     <param type="bool" name="DecayParticleWithCode=111">   false </param>  <!--  pi^{0}            -->`
+Simply change the bool to `true`.
+
