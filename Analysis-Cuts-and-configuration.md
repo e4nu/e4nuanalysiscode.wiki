@@ -16,31 +16,35 @@
 ## Configuration file
 
 ### Analysis cuts
-* UseAllSectors	          false
-* ApplyFiducial           true
-* ApplyAccWeights         true
-* ApplyReso               true
-* ApplyMomCut             true
-* ApplyMottWeight         true
-* ApplyOutEMomCut         true
-* ApplyQ2Cut	          true
-* ApplyWCut               true
-* ApplyPhiOpeningAngle	  false
-* UsePhiThetaBand	  false
-* ApplyThetaSlice	  false
-* ApplyGoodSectorPhiSlice false
-* offset		  0
+```
+UseAllSectors	          false
+ApplyFiducial           true
+ApplyAccWeights         true
+ApplyReso               true
+ApplyMomCut             true
+ApplyMottWeight         true
+ApplyOutEMomCut         true
+ApplyQ2Cut	          true
+ApplyWCut               true
+ApplyPhiOpeningAngle	  false
+UsePhiThetaBand	  false
+ApplyThetaSlice	  false
+ApplyGoodSectorPhiSlice false
+offset		  0
+```
 
 ### Run configuration
-* IsData		false
-* IsCLAS6Analysis       true
-* EBeam			_ENERGY_
-* TargetPdg		_TARGET_
-* NEvents		_Number of events_
-* SubtractBkg           true
-* Toplogy 		11:1,2212:1,-211:0,221:0,22:0
-* MaxBackgroundMultiplicity 4
-* NRotations 1000
+```
+IsData		false
+IsCLAS6Analysis       true
+EBeam			_ENERGY_
+TargetPdg		_TARGET_
+NEvents		_Number of events_
+SubtractBkg           true
+Toplogy 		11:1,2212:1,-211:0,221:0,22:0
+MaxBackgroundMultiplicity 4
+NRotations 1000
+```
 
 The user also has to specify the input and output files. See `example_configuration.txt`.
 
@@ -61,31 +65,35 @@ The user also has to specify the input and output files. See `example_configurat
 # Configuration file
 
 ## Analysis cuts
-* UseAllSectors	          false
-* ApplyFiducial           true
-* ApplyAccWeights         true
-* ApplyReso               true
-* ApplyMomCut             true
-* ApplyMottWeight         true
-* ApplyOutEMomCut         true
-* ApplyQ2Cut	          true
-* ApplyWCut               false
-* ApplyPhiOpeningAngle	  false
-* UsePhiThetaBand	  false
-* ApplyThetaSlice	  false
-* ApplyGoodSectorPhiSlice false
-* offset		  0
+```
+UseAllSectors	          false
+ApplyFiducial           true
+ApplyAccWeights         true
+ApplyReso               true
+ApplyMomCut             true
+ApplyMottWeight         true
+ApplyOutEMomCut         true
+ApplyQ2Cut	          true
+ApplyWCut               false
+ApplyPhiOpeningAngle	  false
+UsePhiThetaBand	  false
+ApplyThetaSlice	  false
+ApplyGoodSectorPhiSlice false
+offset		  0
+```
 
 ## Run configuration
-* IsData		false
-* IsCLAS6Analysis       true
-* EBeam			_ENERGY_
-* TargetPdg		_TARGET_
-* NEvents		_Number of events_
-* SubtractBkg           true
-* Toplogy 		11:1,2212:1,-211:1,221:0,22:0,111:0
-NOTE: The topology definition can be either `11:1,2212:1,-211:1,221:0,22:0,111:0` or `11:1,2212:1,-211:0,221:1,22:0,111:0`
-* MaxBackgroundMultiplicity 4
-* NRotations 1000
+```
+IsData		false
+IsCLAS6Analysis       true
+EBeam			_ENERGY_
+TargetPdg		_TARGET_
+NEvents		_Number of events_
+SubtractBkg           true
+Toplogy 		11:1,2212:1,-211:1,221:0,22:0,111:0
+MaxBackgroundMultiplicity 4
+NRotations 1000
+```
+**NOTE**: The topology definition can be either `11:1,2212:1,-211:1,221:0,22:0,111:0` or `11:1,2212:1,-211:0,221:1,22:0,111:0`
 
 The user also has to specify the input and output files. See `example_configuration.txt`.
