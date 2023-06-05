@@ -58,4 +58,4 @@ Example to run e-C12 events with SUSAv2 and DUNE's flux:
 python eAScatteringGridSubmitter.py --jobs-topdir /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles --total-xsec /pnfs/genie/persistent/users/jtenavid/Splines/GEM21_11a_00_000/master-routine_validation_01-xsec_vA/total_xsec.xml --config-dir /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles/config/ --probe-list 11 --vN-gen-list none --vA-gen-list none --e-ntotevents 10000000 --flux /pnfs/genie/scratch/users/jtenavid/DUNE/LarryFiles/flux_dune_neutrino_ND.root,numu_flux --e-minenergy-fluxrange 1 --e-maxenergy-fluxrange 6 --starting-point 4 --no-ghep-output --gst-output --tune GEM21_11a_00_000 --e-tgt-list 1000060120
 ```
 
-Notice `--config-dir` will configure GENIE to decay pi0.
+Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the configuration dir to `config/CommonDecay.xml` and the corresponding flag is set to true.
