@@ -41,6 +41,13 @@ To use this file to configure GENIE in your jobs, simply create a `config` direc
 ```
 Simply change the bool to `true`.
 
+Your jobs directory should have the following format: 
+- Your_jobs_DIR
+  - config/ 
+    - CommonDecay.xml 
+    - other GENIE configuration files can be added here...
+  - Input files for your jobs: flux.root
+
 ## Launch jobs
 
 The script of interest for e4nu is [src/scripts/production/python/eAScatteringGridSubmitter.py](https://github.com/GENIE-MC/Generator/blob/master/src/scripts/production/python/eAScatteringGridSubmitter.py). To see the different options, simply do: 
