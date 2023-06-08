@@ -66,3 +66,4 @@ Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the
 - Oxigen: `1000080160`
 - Carbon: `1000060120`
 - Argon: `1000200400`
+- Calcium: `1000200480`
