@@ -67,3 +67,17 @@ Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the
 - Carbon: `1000060120`
 - Argon: `1000200400`
 - Calcium: `1000200480`
+
+## CLAS6 Generations
+
+### Energies of interest
+* 1.161 GeV
+* 2.261 GeV
+* 4.461 GeV
+
+### Targets of interest
+For now, 
+- Carbon: `1000060120`
+
+### Configuration of interest
+Pi0 must be decayed using the instructions above. 
