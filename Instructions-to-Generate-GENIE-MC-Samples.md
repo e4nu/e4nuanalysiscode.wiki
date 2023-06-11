@@ -70,10 +70,10 @@ Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the
 
 ## CLAS6 Generations
 
-### Energies of interest
-* 1.161 GeV
-* 2.261 GeV
-* 4.461 GeV
+### Energies of interest and Q2 cut 
+* 1.161 GeV, 0.1 GeV2/c4
+* 2.261 GeV, 0.4 GeV2/c4
+* 4.461 GeV, 0.8 GeV2/c4
 
 ### Targets of interest
 For now, 
