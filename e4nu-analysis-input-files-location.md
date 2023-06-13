@@ -1,9 +1,24 @@
 # Cross section files
+**OLD FILES:**
 In genie gvpms: 
 Most splines can be found here: `/pnfs/genie/persistent/users/apapadop/mySplines`. The files for different Q2 minimum values are available there. The path must be used in the analysis configuration
 
+**UPDATED FILES:**
+* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/EventGeneration/G18_10a_00_000/NoRad`
+  * `G18_10a_nuclei_Q2_def_total_xsec.xml`
+  * `G18_10a_nuclei_Q2_04_total_xsec.xml`
+  * `G18_10a_nuclei_Q2_08_total_xsec.xml`
+
 # Event Generator files
 In genie gpvms: 
+
+**UPDATED FILES:** pi0 decay stored in gst output
+* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/EventGeneration/G18_10a_00_000/NoRad`
+  * `e_on_1000060120_1161MeV_G18_10a_Q2_def.gst.root`
+  * `e_on_1000060120_2261MeV_G18_10a_Q2_04.gst.root`
+  * `e_on_1000060120_4461MeV_G18_10a_Q2_08.gst.root`
+
+**OLD FILES:** pi0 were not decayed 
 For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Exclusive/electrons/`
 * 4He_2261GeV/apapadop_SuSav2_4He_2261GeV_master.root  
 * 4He_4461GeV/apapadop_SuSav2_4He_4461GeV_master.root    
