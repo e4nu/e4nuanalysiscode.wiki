@@ -48,6 +48,8 @@ Your jobs directory should have the following format:
     - other GENIE configuration files can be added here...
   - Input files for your jobs: flux.root
 
+It is highly recommended to turn off all WARNING, INFO and similar messages off, and only report ERRORs. This avoids large output files that might cause your job to go on hold. To turn it off, add the `config/Messanger.xml` file to your config/ directory. Edit it so only ERRORS are reported. 
+
 ## Launch jobs
 
 The script of interest for e4nu is [src/scripts/production/python/eAScatteringGridSubmitter.py](https://github.com/GENIE-MC/Generator/blob/master/src/scripts/production/python/eAScatteringGridSubmitter.py). To see the different options, simply do: 
