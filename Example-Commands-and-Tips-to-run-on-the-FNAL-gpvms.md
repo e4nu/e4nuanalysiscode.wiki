@@ -1,5 +1,5 @@
 # Configuration
-The e4nu configuration for all jobs is available in git-hub: `https://github.com/e4nu/e4nu-GENIE-config/tree/main`. Download it in your working directory.
+The e4nu configuration for all jobs is available in git-hub: [https://github.com/e4nu/e4nu-GENIE-config/tree/main](https://github.com/e4nu/e4nu-GENIE-config/tree/main). Download it in your working directory.
 
 # Running splines - tips 
 The following is common for all GENIE CMCs. 
