@@ -34,6 +34,12 @@ It is not necessary to install GENIE locally to run jobs on the grid. This steps
 ## Prepare input files
 Create a directory in the `pnfs` are, either persistent or scratch. Store any required input file there (such as flux).
 
+Your jobs directory should have the following format: 
+- Your_jobs_DIR
+  - config/ : configuration directory which will contain all GENIE configuration xml files
+    - GENIE configuration files can be added here...
+
+### Enable Pi0 Decay
 GENIE doesn't decay pi0 by default. This can be enabled by changing a GENIE configuration file. [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml). 
 To use this file to configure GENIE in your jobs, simply create a `config` directory within your jobs directory and store the [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml) file in it. The following [line](https://github.com/GENIE-MC/Generator/blob/2735d7106e709e89567d91558380992022f8857c/config/CommonDecay.xml#L29) must be modified to enable pi0 decay: 
 ```
@@ -41,14 +47,23 @@ To use this file to configure GENIE in your jobs, simply create a `config` direc
 ```
 Simply change the bool to `true`.
 
-Your jobs directory should have the following format: 
-- Your_jobs_DIR
-  - config/ 
-    - CommonDecay.xml 
-    - other GENIE configuration files can be added here...
-  - Input files for your jobs: flux.root
-
+### Configuration to minimise output size 
 It is highly recommended to turn off all WARNING, INFO and similar messages off, and only report ERRORs. This avoids large output files that might cause your job to go on hold. To turn it off, add the `config/Messanger.xml` file to your config/ directory. Edit it so only ERRORS are reported. 
+
+### Change Q2 minimum for spline and event generation
+When running GENIE in electron scattering mode, it is possible to change the minimum Q2 cut to improve job efficiency and guarantee enough events in the region of interest. Right now, the Q2 minimum cannot be configured with an xml file, but it is a hardcoded parameter in GENIE. The following options are available:
+* Default Q2 cut of 0.01 GeV. Simply run the latest genie version
+* Q2 minimum of 0.4 GeV: add the option `--git-location https://github.com/e4nu/Generator_Q04` to your script. This will use the code from [https://github.com/e4nu/Generator_Q04](https://github.com/e4nu/Generator_Q04) to build the code on the grid. This code is a fork of GENIE-MC/Generator with the modified Q2 minimum. Use this option for 4GeV runs. 
+* Q2 minimum of 0.8 GeV:  add the option `--git-location https://github.com/e4nu/Generator_Q08` to your script. 
+
+Other options can be added - simply create a fork of the GENIE repository and store it in the e4nu collaboration with the modified parameter. 
+ 
+### Enable radiative corrections
+It is possible to run with radiative corrections. This is not supported by the official GENIE website, but the e4nu collaboration has a version of GENIE with radiative corrections: [https://github.com/e4nu/Generator_Rad](https://github.com/e4nu/Generator_Rad)
+
+Similarly to the Q2 minimum configuration, we can use the e4nu repository to build the code on the node. To do so, add `--git-location https://github.com/e4nu/Generator_Rad` to the script options. This version uses a Q2 cut of 0.01 (default). It is also possible to add a Q2 cut to the radiative corrections. The corresponding repositories are:
+* Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Rad_Q2_04](https://github.com/e4nu/Generator_Rad_Q2_04)
+* Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Rad_Q2_08](https://github.com/e4nu/Generator_Rad_Q2_08)
 
 ## Launch jobs
 
