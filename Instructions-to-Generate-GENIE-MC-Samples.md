@@ -63,6 +63,7 @@ Other options can be added - simply create a fork of the GENIE repository and st
 It is possible to run with radiative corrections. This is not supported by the official GENIE website, but the e4nu collaboration has a version of GENIE with radiative corrections: [https://github.com/e4nu/Generator_Rad](https://github.com/e4nu/Generator_Rad)
 
 Similarly to the Q2 minimum configuration, we can use the e4nu repository to build the code on the node. To do so, add `--git-location https://github.com/e4nu/Generator_Rad` to the script options. This version uses a Q2 cut of 0.01 (default). It is also possible to add a Q2 cut to the radiative corrections. The corresponding repositories are:
+* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator_Rad_Q2_01](https://github.com/e4nu/Generator_Rad_Q2_01)
 * Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Rad_Q2_04](https://github.com/e4nu/Generator_Rad_Q2_04)
 * Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Rad_Q2_08](https://github.com/e4nu/Generator_Rad_Q2_08)
 
