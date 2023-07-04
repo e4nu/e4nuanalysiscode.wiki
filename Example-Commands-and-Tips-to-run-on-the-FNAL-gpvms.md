@@ -16,6 +16,12 @@ Important inputs:
 ```
 python eAScatteringGridSubmitter.py --git-location https://github.com/e4nu/Generator_Rad.git --jobs-topdir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/Q2_def/ --config-dir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/e4nu-GENIE-config/  --probe-list 11 --e-tgt-list 1000060120,1000200400,1000080160,1000010010,1000010020,1000200480 --E-e-maxsplines 10 --N-e-knots 50 --stopping-point 1 --tune G18_10a_00_000 --job-lifetime-vN 15 --subjob-memory 2GB --subjob-disk 2GB --mainjob-lifetime 17
 ```
+
+with Q2 min of 0.1 GeV :
+```
+python eAScatteringGridSubmitter.py --git-location https://github.com/e4nu/Generator_Rad_Q2_01.git --jobs-topdir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/Q2_01/ --config-dir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/e4nu-GENIE-config/  --probe-list 11 --e-tgt-list 1000060120,1000200400,1000080160,1000010010,1000010020,1000200480 --E-e-maxsplines 10 --N-e-knots 50 --stopping-point 1 --tune G18_10a_00_000 --job-lifetime-vN 15 --subjob-memory 2GB --subjob-disk 2GB --mainjob-lifetime 17
+```
+
 ### With Radiative Corrections (and Q2 cuts)
 
 ## Splines on nuclei
