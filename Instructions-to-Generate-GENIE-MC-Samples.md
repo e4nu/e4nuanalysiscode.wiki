@@ -36,8 +36,10 @@ Create a directory in the `pnfs` are, either persistent or scratch. Store any re
 
 Your jobs directory should have the following format: 
 - Your_jobs_DIR
-  - config/ : configuration directory which will contain all GENIE configuration xml files
-    - GENIE configuration files can be added here...
+  - e4nu-GENIE-config/ : configuration directory which will contain all GENIE configuration xml files. You should simply clone it from [https://github.com/e4nu/e4nu-GENIE-config/tree/main](https://github.com/e4nu/e4nu-GENIE-config/tree/main)
+    - GENIE configuration files cloned from [e4nu/e4nu-GENIE-config](https://github.com/e4nu/e4nu-GENIE-config/tree/main)
+
+The modifications are explained in the following sub-sections. However, no further changes are required from the user. Simply use the files from the github repository.
 
 ### Enable Pi0 Decay
 GENIE doesn't decay pi0 by default. This can be enabled by changing a GENIE configuration file. [CommonDecay.xml](https://github.com/GENIE-MC/Generator/blob/master/config/CommonDecay.xml). 
