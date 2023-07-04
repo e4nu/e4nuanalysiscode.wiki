@@ -8,7 +8,14 @@ The main complication when running splines is that EMRES on neutron and proton t
 
 # Examples to run splines
 ## Free nucleon splines
+Important inputs:
+* `--git-location https://github.com/e4nu/Generator_Rad.git`: use correct Generator build
+* `--E-e-maxsplines 10 --N-e-knots 50  `: optimised for CLAS6 purposes
+* `--stopping-point 1 `: only running for free nucleons first
 
+```
+python eAScatteringGridSubmitter.py --git-location https://github.com/e4nu/Generator_Rad.git --jobs-topdir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/Q2_def/ --config-dir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/e4nu-GENIE-config/  --probe-list 11 --e-tgt-list 1000060120,1000200400,1000080160,1000010010,1000010020,1000200480 --E-e-maxsplines 10 --N-e-knots 50 --stopping-point 1 --tune G18_10a_00_000 --job-lifetime-vN 15 --subjob-memory 2GB --subjob-disk 2GB --mainjob-lifetime 17
+```
 ### With Radiative Corrections (and Q2 cuts)
 
 ## Splines on nuclei
