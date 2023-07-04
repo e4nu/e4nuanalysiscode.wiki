@@ -29,14 +29,14 @@ To run events from a pre-computed spline you must:
 
 Example:
 ```
-python eAScatteringGridSubmitter.py --jobs-topdir <OUTPUT_DIR> --tune G18_10a_00_000 --total-xsec /pnfs/genie/scratch/users/jtenavid/MCGenerations/TestCarbonAdi/G18_10a_nuclei_Q2_def_total_xsec.xml --starting-point 4 --e-ntotevents 1000000 --nmaxevents 300000 --probe-list 11 --e-tgt-list 1000060120 --ebeam-energy 0.56 --no-ghep-output --gst-output --job-lifetime-generation 6 --job-memory-generation 3GB --job-disk-generation 3GB --config-dir <OUTPUT_DIR>/e4nu-GENIE-config/
+python eAScatteringGridSubmitter.py --jobs-topdir <OUTPUT_DIR> --tune G18_10a_00_000 --total-xsec /pnfs/genie/scratch/users/jtenavid/MCGenerations/TestCarbonAdi/G18_10a_nuclei_Q2_def_total_xsec.xml --starting-point 4 --e-ntotevents 1000000 --nmaxevents 300000 --probe-list 11 --e-tgt-list 1000060120 --ebeam-energy 0.56 --no-ghep-output --gst-output --job-lifetime-generation 6 --subjob-memory 3GB --subjob-disk 3GB --config-dir <OUTPUT_DIR>/e4nu-GENIE-config/
 ```
 
 # SuSAv2 Events
 There's complications when running `GEM21_11a_00_000` tune (SuSAv2 based configuration) when running events. The complication arises from the fact that the event generation output is bigger than the corresponding one for G18_10a. To succeed running the events, it is very important to turn off all warning, info messages. To turn it off, add the config/Messenger.xml file to your config/ directory. Edit it so only ERRORS are reported. **This is already handled in e4nu-GENIE-config/**.
 
 This will avoid all your jobs to get on hold, but it might still happen. To avoid it, try to increase the memory allocated to each job. 
-* `--job-memory-generation` and `--job-disk-generation` set to 5GB for each case. 
+* `--subjob-memory` and `--subjob-disk` set to 5GB for each case. 
 * `--mainjob-memory` and `--mainjob-disk` to 30 GB. 
 If some individual jobs get on hold, simply resubmit them again. 
 Also reduce the amount of events per file: 
