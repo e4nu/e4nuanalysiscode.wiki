@@ -89,7 +89,7 @@ python eAScatteringGridSubmitter.py --jobs-topdir /pnfs/genie/scratch/users/jten
 Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the configuration dir to `config/CommonDecay.xml` and the corresponding flag is set to true.
 
 ```diff
-+ **More examples are given in the Example Commands and Tips to run on the FNAL gpvms Wiki Page.**
+More examples are given in the Example Commands and Tips to run on the FNAL gpvms Wiki Page.
 ```
 
 ## Targets of interest
