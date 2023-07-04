@@ -52,6 +52,8 @@ Simply change the bool to `true`.
 ### Configuration to minimise output size 
 It is highly recommended to turn off all WARNING, INFO and similar messages off, and only report ERRORs. This avoids large output files that might cause your job to go on hold. To turn it off, add the `config/Messanger.xml` file to your config/ directory. Edit it so only ERRORS are reported. 
 
+## Cloning GENIE from e4nu-repositories 
+Some forks of GENIE are available for configuration purposes. See the following sections:
 ### Change Q2 minimum for spline and event generation
 When running GENIE in electron scattering mode, it is possible to change the minimum Q2 cut to improve job efficiency and guarantee enough events in the region of interest. Right now, the Q2 minimum cannot be configured with an xml file, but it is a hardcoded parameter in GENIE. The following options are available:
 * Default Q2 cut of 0.01 GeV. Simply run the latest genie version
