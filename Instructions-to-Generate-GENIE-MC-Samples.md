@@ -91,7 +91,6 @@ Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the
 ```diff
 + More examples are given in the Example Commands and Tips to run on the FNAL gpvms Wiki Page.
 ```
-+ Hello
 
 ## Targets of interest
 - Hydrogen: `1000010010`
