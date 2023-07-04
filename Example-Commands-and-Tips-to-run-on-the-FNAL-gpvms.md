@@ -2,7 +2,6 @@
 The e4nu configuration for all jobs is available in git-hub: [https://github.com/e4nu/e4nu-GENIE-config/tree/main](https://github.com/e4nu/e4nu-GENIE-config/tree/main). Clone it in your working directory.
 
 # Running splines - tips 
-The following is common for all GENIE CMCs. 
 
 The main complication when running splines is that EMRES on neutron and proton takes a very long time to be computed. This can be optimised by removing resonances on the calculation. If you want to keep all the resonances, it is recommended to first run the splines on free nucleons, and once it is computed, run the rest. Examples are given in the next section.
 
