@@ -53,8 +53,9 @@ It is highly recommended to turn off all WARNING, INFO and similar messages off,
 ### Change Q2 minimum for spline and event generation
 When running GENIE in electron scattering mode, it is possible to change the minimum Q2 cut to improve job efficiency and guarantee enough events in the region of interest. Right now, the Q2 minimum cannot be configured with an xml file, but it is a hardcoded parameter in GENIE. The following options are available:
 * Default Q2 cut of 0.01 GeV. Simply run the latest genie version
-* Q2 minimum of 0.4 GeV: add the option `--git-location https://github.com/e4nu/Generator_Q04` to your script. This will use the code from [https://github.com/e4nu/Generator_Q04](https://github.com/e4nu/Generator_Q04) to build the code on the grid. This code is a fork of GENIE-MC/Generator with the modified Q2 minimum. Use this option for 4GeV runs. 
-* Q2 minimum of 0.8 GeV:  add the option `--git-location https://github.com/e4nu/Generator_Q08` to your script. 
+* Q2 minimum of 0.1 GeV: add the option `--git-location https://github.com/e4nu/Generator_Q201` to your script. This will use the code from [https://github.com/e4nu/Generator_Q201](https://github.com/e4nu/Generator_Q201) to build the code on the grid. This code is a fork of GENIE-MC/Generator with the modified Q2 minimum. Use this option for 1GeV runs. 
+* Q2 minimum of 0.4 GeV: add the option `--git-location https://github.com/e4nu/Generator_Q04` to your script. Use this option for 4GeV runs.
+* Q2 minimum of 0.8 GeV:  add the option `--git-location https://github.com/e4nu/Generator_Q08` to your script. Use this option for 6GeV runs.
 
 Other options can be added - simply create a fork of the GENIE repository and store it in the e4nu collaboration with the modified parameter. 
  
