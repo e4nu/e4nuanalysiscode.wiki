@@ -10,7 +10,10 @@ The main complication when running splines is that EMRES on neutron and proton t
 ## Free nucleon splines
 
 ### With Radiative Corrections (and Q2 cuts)
-
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 ## Splines on nuclei
 
 # Running events from a spline
