@@ -110,6 +110,3 @@ Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the
 ### Targets of interest
 For now, 
 - Carbon: `1000060120`
-
-### Configuration of interest
-Pi0 must be decayed using the instructions above. 
