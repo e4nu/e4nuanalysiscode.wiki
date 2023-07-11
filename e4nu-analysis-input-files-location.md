@@ -13,7 +13,7 @@ Most splines can be found here: `/pnfs/genie/persistent/users/apapadop/mySplines
 In genie gpvms: 
 
 **Afro's FILES:** pi0 decay stored in gst output
-* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/EventGeneration/G18_10a_00_000/NoRad`
+* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/NoRad`
   * `e_on_1000060120_1161MeV_G18_10a_Q2_def.gst.root`
   * `e_on_1000060120_2261MeV_G18_10a_Q2_04.gst.root`
   * `e_on_1000060120_4461MeV_G18_10a_Q2_08.gst.root`
