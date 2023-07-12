@@ -17,7 +17,7 @@ In genie gpvms:
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/GEM21_11a/NoRad/e_on_1000060120_G18_10a_2261MeV_10M_Q2_01.gst.root`
   * `e_on_1000060120_4461MeV_G18_10a_Q2_08.gst.root`
 * **G18_10b_00_000** (hN): 
-  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10b_00_000/NoRad/e_on_1000060120_G18_10b_2261MeV_10M_Q2_04.gst.root `
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10b_00_000/NoRad/e_on_1000060120_G18_10b_2261MeV_10M_Q2_04_NoRad.gst.root `
 * **G18_10c_00_000** (INCL++): 
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10c_00_000/e_on_1000060120_2261MeV_G18_10c_Q2min_04_1200000_NoRad.gst.root`
 * **G18_10d_00_000** (G4 FSI): 
