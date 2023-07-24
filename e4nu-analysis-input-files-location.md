@@ -4,7 +4,7 @@ In genie gvpms:
 Most splines can be found here: `/pnfs/genie/persistent/users/apapadop/mySplines`. The files for different Q2 minimum values are available there. The path must be used in the analysis configuration
 
 **New Updated Files:**
-* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/EventGeneration/G18_10a_00_000/NoRad`
+* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/NoRad`
   * `G18_10a_nuclei_Q2_def_total_xsec.xml`
   * `G18_10a_nuclei_Q2_04_total_xsec.xml`
   * `G18_10a_nuclei_Q2_08_total_xsec.xml`
