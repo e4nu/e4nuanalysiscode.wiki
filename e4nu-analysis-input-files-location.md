@@ -1,5 +1,5 @@
 # Cross section files
-Available for H, 2H, 12C, 16O, 40Ar, 48Fe.
+Available for H, 2H, 12C, 16O, 40Ar, 56Fe.
 
 * G18_10a_00_000: 
   * **Q2 min = 0.1 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_01_total_xsec.xml`
@@ -16,22 +16,19 @@ Available for H, 2H, 12C, 16O, 40Ar, 48Fe.
 ROOT files also available.
 
 # Event Generator files
-In genie gpvms: 
 
 * **G18_10a_00_000** (hA): 
-  * `e_on_1000060120_1161MeV_G18_10a_Q2_def.gst.root`
-  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/GEM21_11a/NoRad/e_on_1000060120_G18_10a_2261MeV_10M_Q2_01.gst.root`
-  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/NoRad/e_on_1000060120_4461MeV_G18_10a_Q2_08_NoRad.gst.root`
+
 * **G18_10b_00_000** (hN): 
-  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10b_00_000/NoRad/e_on_1000060120_G18_10b_2261MeV_10M_Q2_04_NoRad.gst.root `
-  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10b_00_000/NoRad/e_on_1000060120_4461MeV_G18_10b_10M_Q2_08_NoRad.gst.root` 
+
 * **G18_10c_00_000** (INCL++): 
 
 * **G18_10d_00_000** (G4 FSI): 
 
 
 
-**Afro's FILES:** pi0 were not decayed - do not use
+# Previous generation
+**NOTE**: pi0 were not decayed - do not use
 For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Exclusive/electrons/`
 * 4He_2261GeV/apapadop_SuSav2_4He_2261GeV_master.root  
 * 4He_4461GeV/apapadop_SuSav2_4He_4461GeV_master.root    
