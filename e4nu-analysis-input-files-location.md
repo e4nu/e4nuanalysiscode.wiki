@@ -2,7 +2,7 @@
 Available for H, 2H, 12C, 16O, 40Ar, 56Fe.
 
 * G18_10a_00_000: 
-  * **Q2 min = 0.1 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_01_total_xsec.xml`
+  * ***Q2 min = 0.1 ***: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_01_total_xsec.xml`
   * **Q2 min = 0.4 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_04_total_xsec.xml`
   * **Q2 min = 0.8 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_08_total_xsec.xml`
   * **Q2 min = 0.02 (def) **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_002_total_xsec.xml`
