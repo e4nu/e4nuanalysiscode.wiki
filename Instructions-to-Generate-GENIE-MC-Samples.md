@@ -110,3 +110,9 @@ Notice `--config-dir` will configure GENIE to decay pi0 only when setting up the
 ### Targets of interest
 For now, 
 - Carbon: `1000060120`
+
+# Merge GST files
+Run the following:
+`find $PWD -type f -name '*root' | tr "\n" " " | sed "s/,$//g"`
+
+`hadd -f <nameof file>.gst.root list_gst_separated_by_space`
