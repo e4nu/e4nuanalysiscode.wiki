@@ -64,3 +64,18 @@ For each analysed file, a TTree is stored with the following content:
 * HadAlphaT
 * HadDeltaPT
 * HadDeltaPhiT
+
+For MC: 
+* InitialNEvents
+* ConversionFactor
+* TotalXSec
+* MCNormalization
+
+For Data:
+* MassNumber
+* IntegratedCharge
+* TargetLength
+* TargetDensity
+* InitialNEvents
+* ConversionFactor
+* DataNormalization
