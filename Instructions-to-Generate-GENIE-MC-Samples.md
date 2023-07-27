@@ -115,4 +115,4 @@ For now,
 Run the following:
 `find $PWD -type f -name '*root' | tr "\n" " " | sed "s/,$//g"`
 
-`hadd -f <nameof file>.gst.root list_gst_separated_by_space`
+`hadd <nameof file>.gst.root -f list_gst_separated_by_space`
