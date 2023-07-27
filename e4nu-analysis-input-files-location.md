@@ -1,13 +1,18 @@
 # Cross section files
-**AFRO's FILES:**
-In genie gvpms: 
-Most splines can be found here: `/pnfs/genie/persistent/users/apapadop/mySplines`. The files for different Q2 minimum values are available there. The path must be used in the analysis configuration
 
-**New Updated Files:**
-* G18_10a_00_000: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/NoRad`
-  * `G18_10a_nuclei_Q2_def_total_xsec.xml`
-  * `G18_10a_nuclei_Q2_04_total_xsec.xml`
-  * `G18_10a_nuclei_Q2_08_total_xsec.xml`
+* G18_10a_00_000: 
+  * **Q2 min = 0.1 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_01_total_xsec.xml`
+  * **Q2 min = 0.4 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_04_total_xsec.xml`
+ * **Q2 min = 0.8 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_08_total_xsec.xml`
+ * **Q2 min = 0.02 (def) **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_002_total_xsec.xml`
+
+* GEM21_11a_00_000: 
+  * **Q2 min = 0.1 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/GEM21_11a_00_000/GEM21_11a_00_000_eNuclei_Q2min_01_total_xsec.xml`
+  * **Q2 min = 0.4 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/GEM21_11a_00_000/GEM21_11a_00_000_eNuclei_Q2min_04_total_xsec.xml`
+  * **Q2 min = 0.8 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/GEM21_11a_00_000/GEM21_11a_00_000_eNuclei_Q2min_08_total_xsec.xml`
+  * **Q2 min = 0.02 (def) **: 
+
+ROOT files also available.
 
 # Event Generator files
 In genie gpvms: 
