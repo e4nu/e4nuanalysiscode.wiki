@@ -1,5 +1,5 @@
 # Cross section files
-Available for H,2H,12C,16O,40Ar,48Fe.
+Available for H, 2H, 12C, 16O,4 0Ar, 48Fe.
 
 * G18_10a_00_000: 
   * **Q2 min = 0.1 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_01_total_xsec.xml`
