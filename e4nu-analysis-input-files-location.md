@@ -23,6 +23,7 @@ ROOT files also available.
 # Event Generator files
 
 * **G18_10a_00_000** (hA): 
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_01_e_on_1000060120_1161MeV_NoRad.gst.root`
 
 * **G18_10b_00_000** (hN): 
 
@@ -32,7 +33,7 @@ ROOT files also available.
 
 
 
-# Previous generation
+# Previous generation - do not use
 **NOTE**: pi0 were not decayed - do not use
 For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Exclusive/electrons/`
 * 4He_2261GeV/apapadop_SuSav2_4He_2261GeV_master.root  
