@@ -13,6 +13,11 @@ Available for H, 2H, 12C, 16O, 40Ar, 56Fe.
   * **Q2 min = 0.8 **: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/GEM21_11a_00_000/GEM21_11a_00_000_eNuclei_Q2min_08_total_xsec.xml`
   * **Q2 min = 0.02 (def) **: 
 
+* G18_01a : 
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_01a/G18_01a_eNuclei_Q2min_002.xml`
+* G18_02a : 
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_02a/G18_02a_eNucleon_Q2min_002.xml`
+
 ROOT files also available.
 
 # Event Generator files
