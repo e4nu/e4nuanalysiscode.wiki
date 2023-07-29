@@ -4,7 +4,3 @@
 
 ## MC Normalisation
 The cross section at a given energy it is computed from GENIE splines in ROOT format
-
-## CLAS6 Normalisation
-
-The parameters seem a bit unclear. To update
