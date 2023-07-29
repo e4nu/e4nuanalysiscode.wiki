@@ -37,6 +37,9 @@ ROOT files also available.
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/GEM21_11a/GEM21_11a_Q2_01_e_on_1000060120_1161MeV_NoRad.gst.root`
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/GEM21_11a/GEM21_11a_Q2_04_e_on_1000060120_2216MeV_NoRad.gst.root`
 
+You can find an organized list with all files available here: 
+[https://docs.google.com/spreadsheets/d/1Ev_w2BTEUp6Xr7cBYWf-sgulCx0vEs51T8VLYm1CEUg/edit#gid=0](https://docs.google.com/spreadsheets/d/1Ev_w2BTEUp6Xr7cBYWf-sgulCx0vEs51T8VLYm1CEUg/edit#gid=0)
+
 # Previous generation - do not use
 **NOTE**: pi0 were not decayed - do not use
 For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Exclusive/electrons/`
@@ -51,9 +54,6 @@ For GSusaV2 (GEM21_10a) : `/pnfs/genie/persistent/users/apapadop/e4v_SuSav2/Excl
 The corresponding files with QEL-radiative corrections. 
  
 The same folder structure is used to access the G18_10a files: `/pnfs/genie/persistent/users/apapadop/e4v_G2018/Exclusive/electrons`.
-
-You can find an organized list with all files available here: 
-[https://docs.google.com/spreadsheets/d/1Ev_w2BTEUp6Xr7cBYWf-sgulCx0vEs51T8VLYm1CEUg/edit#gid=0](https://docs.google.com/spreadsheets/d/1Ev_w2BTEUp6Xr7cBYWf-sgulCx0vEs51T8VLYm1CEUg/edit#gid=0)
 
 # Data files
 All files are located in the ifarm: `http:///w/hallb-scshelf2102/clas/claseg2/apapadop/`. Only e4nu members with ifarm account can access these. 
