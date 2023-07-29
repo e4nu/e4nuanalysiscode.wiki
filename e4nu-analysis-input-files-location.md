@@ -33,6 +33,7 @@ ROOT files also available.
 
 * **GEM21_11a_00_000*** : 
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/GEM21_11a/GEM21_11a_Q2_01_e_on_1000060120_1161MeV_NoRad.gst.root`
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/GEM21_11a/GEM21_11a_Q2_04_e_on_1000060120_2216MeV_NoRad.gst.root`
 
 # Previous generation - do not use
 **NOTE**: pi0 were not decayed - do not use
