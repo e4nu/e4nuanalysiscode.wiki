@@ -64,7 +64,7 @@ When running GENIE in electron scattering mode, it is possible to change the min
 Other options can be added - simply create a fork of the GENIE repository and store it in the e4nu collaboration with the modified parameter. 
  
 The corresponding repositories are:
-* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator_Q201](https://github.com/e4nu/Generator_Q201)
+* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator_Q201](https://github.com/e4nu/Generator-Q201)
 * Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Q04](https://github.com/e4nu/Generator_Q04)
 * Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Q08](https://github.com/e4nu/Generator_Q08)
 
