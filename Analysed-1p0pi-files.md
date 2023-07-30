@@ -28,7 +28,7 @@ Here you can find the location of analized 1p0pi files using the input files spe
    * True Reco: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p0pi/e4nuanalysis_1p0pianalysis_G18_10b_Q2_04_e_on_1000060120_2261MeV_NoRad_truereco.root`
 
 * GEM21_11a_00_000:
-   * True :
+   * True : `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p0pi/e4nuanalysis_1p0pianalysis_GEM21_11a_Q2_04_e_on_1000060120_2261MeV_NoRad_true.root`
    * True Reco: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p0pi/e4nuanalysis_1p0pianalysis_GEM21_11a_Q2_04_e_on_1000060120_2261MeV_NoRad_truereco.root`
 
 * GEM21_11b_00_000:
