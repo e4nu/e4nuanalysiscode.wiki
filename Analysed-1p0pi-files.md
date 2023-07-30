@@ -3,8 +3,8 @@ Here you can find the location of analized 1p0pi files using the input files spe
 # MC Analysis
 **1GeV C12 analysis**:
 * G18_10a_00_000:
-   * sdfs
-   * sdfs
+   * True :
+   * True Reco: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p0pi/e4nuanalysis_1p0pianalysis_G18_10a_Q2_01_e_on_1000060120_1161MeV_NoRad_truereco.root`
 * G18_10b_00_000:
 
 * GEM21_11a_00_000:
