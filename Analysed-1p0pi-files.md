@@ -24,7 +24,7 @@ Here you can find the location of analized 1p0pi files using the input files spe
 **4GeV C12 analysis**:
 * G18_10a_00_000:
    * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p0pi/e4nuanalysis_1p0pianalysis_G18_10a_Q2_08_e_on_1000060120_4461MeV_NoRad_true.root`
-   * dd
+   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p0pi/e4nuanalysis_1p0pianalysis_G18_10a_Q2_08_e_on_1000060120_4461MeV_NoRad_truereco.root`
 * G18_10b_00_000:
 
 * GEM21_11a_00_000:
