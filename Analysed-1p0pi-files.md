@@ -13,8 +13,8 @@ Here you can find the location of analized 1p0pi files using the input files spe
 
 **2GeV C12 analysis**:
 * G18_10a_00_000:
-   * 
-   * 
+   * dd
+   * dd
 * G18_10b_00_000:
 
 * GEM21_11a_00_000:
@@ -23,8 +23,8 @@ Here you can find the location of analized 1p0pi files using the input files spe
 
 **4GeV C12 analysis**:
 * G18_10a_00_000:
-   * 
-   * 
+   * dd
+   * dd
 * G18_10b_00_000:
 
 * GEM21_11a_00_000:
