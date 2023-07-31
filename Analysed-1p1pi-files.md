@@ -69,8 +69,8 @@ Here you can find the location of analized 1p0pi files using the input files spe
 **4GeV C12 analysis**:
 * G18_10a_00_000:
    * 1p1pip: 
-      * True : 
-      * True Reco: 
+      * True : `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p1pip/e4nuanalysis_1p1pipanalysis_G18_10a_Q2_08_e_on_1000060120_4461MeV_NoRad_true.root`
+      * True Reco: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p1pip/e4nuanalysis_1p1pipanalysis_G18_10a_Q2_08_e_on_1000060120_4461MeV_NoRad_truereco.root`
    * 1p1pim: 
       * True : 
       * True Reco: 
