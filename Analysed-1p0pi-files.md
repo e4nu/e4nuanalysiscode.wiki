@@ -54,8 +54,8 @@ Here you can find the location of analized 1p0pi files using the input files spe
 
 
 # CLAS6 Data Analysis
-**1GeV C12 analysis**:
+**1GeV C12 analysis**: `/u/home/jtena/Software/e4nuanalysiscode/e4nuanalysis_1p0pianalysis_e_on_1000060120_1161MeV_clas6data.root`
 
-**2GeV C12 analysis**:
+**2GeV C12 analysis**: `/u/home/jtena/Software/e4nuanalysiscode/e4nuanalysis_1p0pianalysis_e_on_1000060120_2261MeV_clas6data.root`
 
-**4GeV C12 analysis**:
+**4GeV C12 analysis**: `/u/home/jtena/Software/e4nuanalysiscode/e4nuanalysis_1p0pianalysis_e_on_1000060120_2261MeV_clas6data.root`
