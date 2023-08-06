@@ -2,6 +2,9 @@ Here you can find the location of analized 1p0pi files using the input files spe
 
 # MC Analysis
 **1GeV C12 analysis**:
+When $a \ne 0$, there are two solutions to $(ax^2 + bx + c = 0)$ and they are 
+$$ x = {-b \pm \sqrt{b^2-4ac} \over 2a} $$
+
 * G18_10a_00_000:
    * 1p1$ \pi^{+} $: 
       * True : `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p1pip/e4nuanalysis_1p1pipanalysis_G18_10a_Q2_01_e_on_1000060120_1161MeV_NoRad_true.root`
