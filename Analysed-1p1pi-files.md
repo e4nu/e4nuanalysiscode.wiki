@@ -47,7 +47,6 @@ Here you can find the location of analized 1p0pi files using the input files spe
       * True : 
       * True Reco: 
  
-
 **2GeV C12 analysis**:
 * G18_10a_00_000 No FSI:
    * 1p1pim: 
@@ -59,9 +58,7 @@ Here you can find the location of analized 1p0pi files using the input files spe
       * True Reco: 
 
 * G18_10a_00_000:
-   * 1p1pim: 
-      * True :
-      * True Reco: 
+   * 1p1pim: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p1pim/e4nuanalysis_1p1pimanalysis_G18_10a_Q2_04_e_on_1000060120_2261MeV_NoRad_true`
 
    * 1p1pip: 
       * True : 
