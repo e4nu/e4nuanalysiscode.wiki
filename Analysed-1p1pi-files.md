@@ -37,6 +37,8 @@ Here you can find the location of analized 1p0pi files using the input files spe
 
    * 1p1pip: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p1pip/e4nuanalysis_1p1pipanalysis_G18_10a_Q2_04_e_on_1000060120_2261MeV_NoRad` 
 
+   * 1pim: ` /pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1pim/e4nuanalysis_1pimanalysis_G18_10a_Q2_04_e_on_1000060120_2261MeV_NoRad`
+
 * G18_10b_00_000:
 
    * 1p1pim: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/AnalisedFiles/1p1pim/e4nuanalysis_1p1pimanalysis_G18_10b_Q2_04_e_on_1000060120_2261MeV_NoRad`
