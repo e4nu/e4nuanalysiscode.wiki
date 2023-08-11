@@ -7,6 +7,11 @@ Available for H, 2H, 12C, 16O, 40Ar, 56Fe.
   * **Q2 min = 0.8**: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_08_total_xsec.xml`
   * **Q2 min = 0.02 (def)**: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_002_total_xsec.xml`
 
+* G18_10a_00_000 with MiniBooNE Form Factor: 
+  * **Q2 min = 0.1** : `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_01_MBFF_total_xsec.xml`
+  * **Q2 min = 0.4**: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_04_MB_FF_total_xsec.xml`
+  * **Q2 min = 0.8**: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eNuclei_Q2min_08_MB_FF_total_xsec.xml`
+
 * GEM21_11a_00_000: 
   * **Q2 min = 0.1**: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/GEM21_11a_00_000/GEM21_11a_00_000_eNuclei_Q2min_01_total_xsec.xml`
   * **Q2 min = 0.4**: `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/GEM21_11a_00_000/GEM21_11a_00_000_eNuclei_Q2min_04_total_xsec.xml`
@@ -32,6 +37,11 @@ ROOT files also available.
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_01_e_on_1000060120_1161MeV_NoRad.gst.root`
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_04_e_on_1000060120_2261MeV_NoRad.gst.root`
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_08_e_1000060120_4461MeV_NoRad.gst.root`
+
+* **G18_10a_00_000** (hA with MiniBooNE Form Factors): 
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_01_MBFF_e_on_1000060120_1161MeV_NoRad.gst.root`
+  * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_04_MBFF_e_on_1000060120_2261MeV_NoRad.gst.root`
+  *  `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/G18_10a_Q2_08_MBFF_e_1000060120_4461MeV_NoRad.gst.root`
 
 * **G18_10b_00_000** (hN): 
   * `/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10b_00_000/G18_10b_Q2_01_e_on_1000060120_1161MeV_NoRad.gst.root`
