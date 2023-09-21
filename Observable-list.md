@@ -18,4 +18,7 @@
 * HadSystemDeltaPT: TKI variable, dpt. It is calculated using the total momentum of the hadronic system
 * HadSystemDeltaAlphaT: TKI variable, dalphat. It is calculated using the total momentum of the hadronic system
 * HadSystemDeltaPhiT: TKI variable, dphit. It is calculated using the total momentum of the hadronic system
-
+* MissingEnergy
+* MissingMomentum
+* MissingAngle 
+* HadronsAngle
