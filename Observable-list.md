@@ -22,6 +22,9 @@
 * MissingMomentum
 * MissingAngle 
 * HadronsAngle
+* AdlerAngleThetaPi
+* AdlerAnglePhiPi
+* Angleqvshad
 
 
 # Adler's angle definition
