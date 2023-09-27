@@ -97,3 +97,17 @@ Here you can find the location of analized 1p0pi files using the input files spe
 # MC Analysis, one pion analysis
 
 # CLAS6 Data Analysis, one pion analysis
+
+All analysed files can be found here: `/u/home/jtena/Software/e4nuanalysiscode`
+* `e4nuanalysis_1p1pimanalysis_e_on_1000060120_1161MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1p1pimanalysis_e_on_1000060120_2261MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1p1pimanalysis_e_on_1000060120_4461MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1p1pipanalysis_e_on_1000060120_1161MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1p1pipanalysis_e_on_1000060120_2261MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1p1pipanalysis_e_on_1000060120_4461MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1pimanalysis_e_on_1000060120_1161MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1pimanalysis_e_on_1000060120_2261MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1pimanalysis_e_on_1000060120_4461MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1pipanalysis_e_on_1000060120_1161MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1pipanalysis_e_on_1000060120_2261MeV_4MaxBkgMult_clas6data.root`
+* `e4nuanalysis_1pipanalysis_e_on_1000060120_4461MeV_4MaxBkgMult_clas6data.root`
