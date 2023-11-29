@@ -24,3 +24,7 @@ python eAScatteringGridSubmitter.py --jobs-topdir <Your_directory_scratch> --tot
 ```
 
 3. Apply radiation weights (vertex, vacuum, Bremsstrahlung) to event and correct outgoing electron for external radiation using [./process_radweights](https://github.com/e4nu/e4nuanalysiscode/blob/develop/Systematics/src/apps/process_radweights.cxx)
+
+```
+./process_radweights --input-gst-file /pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/RadFlux_G18_10a_H_4320MeV.gst.root --target 1000010010 --true-EBeam 4.32
+```
