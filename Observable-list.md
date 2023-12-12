@@ -1,3 +1,5 @@
+You can check the complete list [here.](https://github.com/e4nu/e4nuanalysiscode/blob/master/src/plotting/PlottingUtils.cxx)
+
 * ECal: reconstruction of the neutrino energy using the calorimetric information of final state particles
 * EQEL: reconstruction of the neutrino energy under quasi-elastic approximation
 * EnergyTransfer
