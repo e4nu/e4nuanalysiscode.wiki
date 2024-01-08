@@ -7,7 +7,7 @@ This instructions provide the users with the tools to compute radiative correcti
 
 > Where the model "simc" includes external radiation via the method explained in [PhysRevC.64.054610](https://journals.aps.org/prc/abstract/10.1103/PhysRevC.64.054610).
 > The expected output is: 
-<img width="495" alt="image" src="https://github.com/e4nu/e4nuanalysiscode/assets/36236227/8cd9e13a-dab3-454f-939a-b6be75272cad">
+<img width="458" alt="image" src="https://github.com/e4nu/e4nuanalysiscode/assets/36236227/a335c842-8e1f-42c3-b446-e4e7b6625b21">
 
 > It is stored in the `radflux_H_4325MeV.root` as `hradflux`.
 
