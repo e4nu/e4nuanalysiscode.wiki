@@ -63,7 +63,7 @@ python eAScatteringGridSubmitter.py  --tune G18_10a_00_000 --git-location https:
 
 This will create the splines up to 10 GeV for H, D, C and Ar. 
 
-# Run events with radiative corrections and Q2 min
+# Run events with radiative corrections 
 ```
-python eAScatteringGridSubmitter.py --git-location https://github.com/e4nu/Generator_Rad_Q2_04.git --jobs-topdir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/Q2_08/ --config-dir /pnfs/genie/scratch/users/jtenavid/MCGenerations/G18_10a_00_000_splines/Rad/e4nu-GENIE-config/  --probe-list 11 --e-tgt-list 1000060120 --stopping-point 4 --tune G18_10a_00_000 --subjob-memory 3GB --subjob-disk 3GB --mainjob-lifetime 25 --total-xsec /pnfs/genie/persistent/users/jtenavid/EventGeneration/G18_10a_00_000/NoRad/G18_10a_nuclei_Q2_04_total_xsec.xml --e-ntotevents 10000000 --store-comitinfo --no-ghep-output --gst-output --submit-jobs --ebeam-energy 2.261
+python eAScatteringGridSubmitter.py --jobs-topdir /pnfs/genie/scratch/users/jtenavid/GENIE_e4nu_Generations/G18_10a/AdiRad/ --total-xsec /pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/Splines/G18_10a_00_000/G18_10a_00_000_eFreeNucleon_Q2min_08_total_xsec.xml --config-dir /pnfs/genie/persistent/users/jtenavid/e4nu_files/e4nu-GENIE-config --probe-list 11 --vN-gen-list none --vA-gen-list none --e-ntotevents 10000000 --starting-point 4 --no-ghep-output --gst-output --tune G18_10a_00_000 --e-tgt-list 1000010010 --store-comitinfo --subjob-disk 4GB --subjob-memory 4GB --mainjob-memory 10GB --mainjob-disk 10GB --ebeam-energy 4.325 --git-location https://github.com/e4nu/Generator-Rad --git-branch jtv_radcorr --event-generator-list EMQEradcorr
 ```
