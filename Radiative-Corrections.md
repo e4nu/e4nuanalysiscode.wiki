@@ -34,3 +34,6 @@ I.e:
 ```
 python submit_rad_gpvm.py --git-branch develop/Systematics --directory /pnfs/genie/scratch/users/jtenavid/GENIE_e4nu_Generations/2024Generation/G18_10a/RadCorr_simple/master-routine_validation_01-eScattering/ --ebeam-energy 4.325
 ```
+The output gst.root files are stored in radcorr/ directory, whithin the specified one. One can merge all the files by:
+1. ```find $PWD -type f -name '*root' | tr "\n" " " | sed "s/,$//g"```
+2. ```hadd <nameof file>.gst.root -f <list_gst_separated_by_space>```
