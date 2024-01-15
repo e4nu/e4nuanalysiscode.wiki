@@ -28,3 +28,9 @@ python eAScatteringGridSubmitter.py --jobs-topdir <Your_directory_scratch> --tot
 ```
 ./process_radweights --input-gst-file /pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/EventGeneration/G18_10a_00_000/RadFlux_G18_10a_H_4320MeV.gst.root --target 1000010010 --true-EBeam 4.325
 ```
+
+If the Genie gst file contains many events, the calculation takes long time. It is preferred to split the calculation and launch the jobs at the grid. To do so, you can use the $E4NUANALYSIS/src/scripts/submit_rad_gpvm.py code. Given a directory path, it will radiate all existing gst.root files within the directory.
+I.e:
+```
+python submit_rad_gpvm.py --git-branch develop/Systematics --directory /pnfs/genie/scratch/users/jtenavid/GENIE_e4nu_Generations/2024Generation/G18_10a/RadCorr_simple/master-routine_validation_01-eScattering/ --ebeam-energy 4.325
+```
