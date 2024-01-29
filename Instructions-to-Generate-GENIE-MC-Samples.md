@@ -64,17 +64,17 @@ When running GENIE in electron scattering mode, it is possible to change the min
 Other options can be added - simply create a fork of the GENIE repository and store it in the e4nu collaboration with the modified parameter. 
  
 The corresponding repositories are:
-* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator-Q201](https://github.com/e4nu/Generator-Q201)
-* Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Q04](https://github.com/e4nu/Generator_Q04)
-* Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Q08](https://github.com/e4nu/Generator_Q08)
+* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator-Q201.git](https://github.com/e4nu/Generator-Q201.git)
+* Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Q04.git](https://github.com/e4nu/Generator_Q04.git)
+* Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Q208.git](https://github.com/e4nu/Generator_Q208.git)
 
 ### Enable radiative corrections
 It is possible to run with radiative corrections. This is not supported by the official GENIE website, but the e4nu collaboration has a version of GENIE with radiative corrections: [https://github.com/e4nu/Generator_Rad](https://github.com/e4nu/Generator_Rad)
 
 Similarly to the Q2 minimum configuration, we can use the e4nu repository to build the code on the node. To do so, add `--git-location https://github.com/e4nu/Generator_Rad` to the script options. This version uses a Q2 cut of 0.01 (default). It is also possible to add a Q2 cut to the radiative corrections. The corresponding repositories are:
-* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator_Rad_Q2_01](https://github.com/e4nu/Generator_Rad_Q2_01)
-* Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Rad_Q2_04](https://github.com/e4nu/Generator_Rad_Q2_04)
-* Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Rad_Q2_08](https://github.com/e4nu/Generator_Rad_Q2_08)
+* Q2 min of 0.1 GeV: [https://github.com/e4nu/Generator-Q201.git](https://github.com/e4nu/Generator-Q201.git)
+* Q2 min of 0.4 GeV: [https://github.com/e4nu/Generator_Q04.git](https://github.com/e4nu/Generator_Q04.git)
+* Q2 min of 0.8 GeV: [https://github.com/e4nu/Generator_Q208.git](https://github.com/e4nu/Generator_Q208.git)
 
 ## Launch jobs
 
