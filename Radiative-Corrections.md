@@ -10,6 +10,11 @@ This instructions provide the users with the tools to compute radiative correcti
 <img width="458" alt="image" src="https://github.com/e4nu/e4nuanalysiscode/assets/36236227/a335c842-8e1f-42c3-b446-e4e7b6625b21">
 
 > It is stored in the `radflux_H_4325MeV.root` as `hradflux`.
+For bookkeeping, the standard fluxes with high precision are computed and stored here:/pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/2024Generation
+
+- radflux_C_1161MeV.root
+- radflux_C_2261MeV.root
+- radflux_C_4461MeV.root
 
 2. Generate GENIE events with "radiated"-flux. In the example above, we use a Q2min of 0.8 GeV2.
 
